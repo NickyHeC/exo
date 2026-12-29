@@ -6866,9 +6866,9 @@ checksum = "67b1b7a3b5fe4f1376887184045fcf45c69e92af734b7aaddc05fb777b6fbd03"
 
 [[package]]
 name = "smol-cloud"
-version = "1.40.5"
+version = "1.46.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "163806dec0a7740f85d72d3c557f0c31000e12cd181b257be13ad15a186e977f"
+checksum = "f3d5bef8a1215769830e34b01623593f6e39621378487ca2dfc666fffb9a9aff"
 dependencies = [
  "base64 0.22.1",
  "futures-util",
@@ -6882,9 +6882,9 @@ dependencies = [
 
 [[package]]
 name = "smolmachines"
-version = "1.40.5"
+version = "1.46.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "78c174f190e40056c7cf9952b345a362aad084556f5aaec6b024d2256046f4e5"
+checksum = "a356e506e60c7b4b6a80680f9648df8ea06c60ba87703d3b18a63df434bb2523"
 dependencies = [
  "flate2",
  "futures-util",
